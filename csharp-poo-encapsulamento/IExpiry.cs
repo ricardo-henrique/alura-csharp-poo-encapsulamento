@@ -1,0 +1,4 @@
+interface IExpiry
+{
+    bool IsExpired();
+}
