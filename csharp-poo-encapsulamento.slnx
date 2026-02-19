@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="csharp-poo-encapsulamento/csharp-poo-encapsulamento.csproj" />
+  <Project Path="ModTest/ModTest.csproj" Id="fc1ac1d7-d27a-4799-8a4b-19a46ad3b2b6" />
 </Solution>
