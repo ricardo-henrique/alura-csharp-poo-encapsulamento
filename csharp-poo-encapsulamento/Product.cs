@@ -34,6 +34,11 @@ abstract class Product
         Price = Price * (1 - discount / 100);
     }
 
+    public void ChangePriceWithDiscount(int discount)
+    {
+        Price = Price - discount;
+    }
+
     public void rate(int grade, string comments)
     {
         Rating = new Rating(grade, comments);
