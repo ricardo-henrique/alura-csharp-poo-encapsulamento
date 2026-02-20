@@ -26,4 +26,9 @@ class DigitalProduct : Product, IExpiry
     {
         return DateTime.Now > PurchaseDate.AddYears(2);
     }
+
+    public override void Delivery(string address)
+    {
+        Console.WriteLine($"Enviando {Name} para o email {address} ");
+    }
 }

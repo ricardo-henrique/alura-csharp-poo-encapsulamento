@@ -18,4 +18,8 @@ class PhysicalProduct : Product
         return Stock > 0;
     }
 
+    public override void Delivery(string address)
+    {
+        Console.WriteLine($"Calculando Frete com base no {address} e enviando {Name}");
+    }
 }

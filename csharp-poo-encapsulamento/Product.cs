@@ -39,8 +39,13 @@ abstract class Product
         Price = Price - discount;
     }
 
-    public void rate(int grade, string comments)
+    public void Rate(int grade, string comments)
     {
         Rating = new Rating(grade, comments);
+    }
+
+    public virtual void Delivery(string address)
+    {
+        Console.WriteLine("Entrega Generica");
     }
 }
